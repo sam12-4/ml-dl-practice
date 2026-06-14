@@ -1,0 +1,12 @@
+# Developed and tested with Python 3.12 on macOS (Apple Silicon).
+# TensorFlow does not yet publish wheels for Python 3.14 — use 3.10–3.12.
+
+# Classical ML — California housing regression
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+
+# Deep learning — MNIST classifier, perceptron
+tensorflow>=2.16
+matplotlib>=3.8
